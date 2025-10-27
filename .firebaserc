@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "financialfriendai"
+  },
+  "targets": {
+    "financialfriendai": {
+      "hosting": {
+        "financialfriendai-d3168": [
+          "financialfriendai-d3168"
+        ]
+      }
+    }
+  }
+}
